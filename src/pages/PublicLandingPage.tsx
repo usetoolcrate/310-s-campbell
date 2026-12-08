@@ -83,7 +83,7 @@ const USE_CASES: UseCase[] = [
 const LEDGER: [string, React.ReactNode][] = [
   ["Address", "310 S Campbell Ave, Springfield, MO 65806"],
   ["Space available", "4,000 SF on the ground floor"],
-  ["Rent", "$13.00 / SF / year — about $4,333 per month"],
+  ["Rent", "$11.00 / SF / year — about $3,667 per month"],
   ["Lease type", "Modified gross"],
   ["Term", "2–5 years, negotiable"],
   ["Available", "Now"],
@@ -308,7 +308,7 @@ export function PublicLandingPage() {
         >
           {[
             ["4,000 SF", "ground floor, open plan"],
-            ["$13 / SF / yr", "≈ $4,333 per month"],
+            ["$11 / SF / yr", "≈ $3,667 per month"],
             ["Modified gross", "2–5 year term"],
             ["Available now", "basement included"],
           ].map(([big, small]) => (
@@ -468,12 +468,12 @@ export function PublicLandingPage() {
               </div>
               <div className="mt-2 space-y-1.5 text-[14px]" style={{ fontFamily: "'DM Mono', monospace" }}>
                 <div className="flex justify-between gap-4">
-                  <span>4,000 SF × $13.00</span>
-                  <span>$52,000 / yr</span>
+                  <span>4,000 SF × $11.00</span>
+                  <span>$44,000 / yr</span>
                 </div>
                 <div className="flex justify-between gap-4">
                   <span>÷ 12 months</span>
-                  <span>$4,333 / mo</span>
+                  <span>$3,667 / mo</span>
                 </div>
                 <div className="flex justify-between gap-4" style={{ color: SAGE }}>
                   <span>basement storage</span>
